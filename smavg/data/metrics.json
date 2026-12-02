@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T09:44:10.555343Z",
+  "as_of": "2026-12-02T13:32:21.179500Z",
   "track": "pure_model",
   "metrics": [
     {
@@ -19,7 +19,7 @@
     {
       "domain": "K",
       "name": "MMLU-Ecosystem",
-      "score": 0.41236937734604256,
+      "score": 0.4091408100014184,
       "trust": "measured",
       "source": "hf-mmlu-live-20261202"
     }
