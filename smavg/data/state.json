@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-05T23:48:44.411742Z",
+  "as_of": "2026-12-06T03:36:37.089575Z",
   "track": "pure_model",
   "domain_means": {
     "M": 0.5533577143518423,
-    "WM": 0.33006,
+    "WM": 0.33007,
     "K": 0.4149930799041391
   },
   "agi_percent": 13.0,
@@ -12,5 +12,5 @@
     "metrics_total": 3,
     "metrics_counted": 3
   },
-  "commit": "b11ca86"
+  "commit": "fb0bc08"
 }
