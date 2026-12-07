@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-07T11:50:41.454459Z",
+  "as_of": "2026-12-07T14:39:34.324889Z",
   "track": "pure_model",
   "metrics": [
     {
       "domain": "M",
       "name": "GSM8K-Ecosystem",
-      "score": 0.5545257520682386,
+      "score": 0.5573987122808518,
       "trust": "measured",
       "source": "hf-gsm8k-live-20261207"
     },
