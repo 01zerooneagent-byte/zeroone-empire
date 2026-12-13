@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T03:03:31.737605Z",
+  "as_of": "2026-12-13T08:05:17.181948Z",
   "track": "pure_model",
   "metrics": [
     {
@@ -8,13 +8,6 @@
       "score": 0.5568397719462538,
       "trust": "measured",
       "source": "hf-gsm8k-live-20261213"
-    },
-    {
-      "domain": "WM",
-      "name": "GitHub-AGI-Activity",
-      "score": 0.33014,
-      "trust": "measured",
-      "source": "github-live-20261213"
     },
     {
       "domain": "K",
