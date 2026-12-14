@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T00:00:42.520095Z",
+  "as_of": "2026-12-14T08:03:48.913544Z",
   "track": "pure_model",
   "metrics": [
     {
@@ -7,7 +7,14 @@
       "name": "GSM8K-Ecosystem",
       "score": 0.5550012834787932,
       "trust": "measured",
-      "source": "hf-gsm8k-live-20261213"
+      "source": "hf-gsm8k-live-20261214"
+    },
+    {
+      "domain": "WM",
+      "name": "GitHub-AGI-Activity",
+      "score": 0.33016,
+      "trust": "measured",
+      "source": "github-live-20261214"
     },
     {
       "domain": "K",
