@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-16T05:08:22.668430Z",
+  "as_of": "2026-12-16T12:37:42.460967Z",
   "track": "pure_model",
   "metrics": [
     {
       "domain": "M",
       "name": "GSM8K-Ecosystem",
-      "score": 0.5542526105605247,
+      "score": 0.5556416908504241,
       "trust": "measured",
       "source": "hf-gsm8k-live-20261216"
     },
@@ -19,7 +19,7 @@
     {
       "domain": "K",
       "name": "MMLU-Ecosystem",
-      "score": 0.6647672572242773,
+      "score": 0.7392543085831091,
       "trust": "measured",
       "source": "hf-mmlu-live-20261216"
     }
