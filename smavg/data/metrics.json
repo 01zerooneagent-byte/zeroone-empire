@@ -1,14 +1,7 @@
 {
-  "as_of": "2026-12-17T16:47:19.387421Z",
+  "as_of": "2026-12-17T19:27:59.287489Z",
   "track": "pure_model",
   "metrics": [
-    {
-      "domain": "M",
-      "name": "GSM8K-Ecosystem",
-      "score": 0.5582452998690642,
-      "trust": "measured",
-      "source": "hf-gsm8k-live-20261217"
-    },
     {
       "domain": "WM",
       "name": "GitHub-AGI-Activity",
@@ -22,6 +15,13 @@
       "score": 0.739548444109508,
       "trust": "measured",
       "source": "hf-mmlu-live-20261217"
+    },
+    {
+      "domain": "M",
+      "name": "GSM8K-Ecosystem",
+      "score": 0.5582452998690642,
+      "trust": "measured",
+      "source": "hf-gsm8k-live-20261217"
     }
   ]
 }
