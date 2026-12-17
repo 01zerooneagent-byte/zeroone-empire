@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T14:44:39.488610Z",
+  "as_of": "2026-12-17T16:47:19.387421Z",
   "track": "pure_model",
   "domain_means": {
     "M": 0.5582452998690642,
@@ -12,5 +12,5 @@
     "metrics_total": 3,
     "metrics_counted": 3
   },
-  "commit": "8861308"
+  "commit": "12e0774"
 }
