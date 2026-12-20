@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-20T08:51:51.430964Z",
+  "as_of": "2026-12-20T14:03:17.609382Z",
   "track": "pure_model",
   "metrics": [
     {
       "domain": "WM",
       "name": "GitHub-AGI-Activity",
-      "score": 0.33018,
+      "score": 0.33019,
       "trust": "measured",
       "source": "github-live-20261220"
     },
@@ -19,7 +19,7 @@
     {
       "domain": "M",
       "name": "GSM8K-Ecosystem",
-      "score": 0.5735372790404354,
+      "score": 0.5855806594507095,
       "trust": "measured",
       "source": "hf-gsm8k-live-20261220"
     }
