@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-26T20:33:27.440579Z",
+  "as_of": "2026-12-26T22:37:18.534953Z",
   "track": "pure_model",
   "metrics": [
     {
       "domain": "WM",
       "name": "GitHub-AGI-Activity",
-      "score": 0.33017,
+      "score": 0.33018,
       "trust": "measured",
       "source": "github-live-20261226"
     },
