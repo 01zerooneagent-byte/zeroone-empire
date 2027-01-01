@@ -1,13 +1,13 @@
 {
-  "as_of": "2027-01-01T03:27:16.679655Z",
+  "as_of": "2027-01-01T10:00:30.335388Z",
   "track": "pure_model",
   "metrics": [
     {
-      "domain": "K",
-      "name": "MMLU-Ecosystem",
-      "score": 0.7429677048471629,
+      "domain": "M",
+      "name": "GSM8K-Ecosystem",
+      "score": 0.632356559294629,
       "trust": "measured",
-      "source": "hf-mmlu-live-20270101"
+      "source": "hf-gsm8k-live-20270101"
     },
     {
       "domain": "WM",
@@ -17,11 +17,11 @@
       "source": "github-live-20270101"
     },
     {
-      "domain": "M",
-      "name": "GSM8K-Ecosystem",
-      "score": 0.632356559294629,
+      "domain": "K",
+      "name": "MMLU-Ecosystem",
+      "score": 0.7431339970151579,
       "trust": "measured",
-      "source": "hf-gsm8k-live-20270101"
+      "source": "hf-mmlu-live-20270101"
     }
   ]
 }
