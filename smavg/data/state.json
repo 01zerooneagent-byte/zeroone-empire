@@ -1,16 +1,15 @@
 {
-  "as_of": "2027-01-02T05:11:03.770920Z",
+  "as_of": "2027-01-02T07:23:07.868348Z",
   "track": "pure_model",
   "domain_means": {
-    "K": 0.7431339970151579,
-    "WM": 0.33022,
-    "M": 0.6321469575642328
+    "M": 0.6321469575642328,
+    "K": 0.7431339970151579
   },
-  "agi_percent": 17.1,
+  "agi_percent": 13.8,
   "time_percent": 50.0,
   "counts": {
-    "metrics_total": 3,
-    "metrics_counted": 3
+    "metrics_total": 2,
+    "metrics_counted": 2
   },
-  "commit": "21a7cff"
+  "commit": "c28a861"
 }
